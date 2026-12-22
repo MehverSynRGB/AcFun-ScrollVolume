@@ -11,8 +11,8 @@
 // @match               http*://acfun.cn/*
 // @match               http*://www.acfun.cn
 // @match               http*://www.acfun.cn/*
-// @license             MPL-2.0
-// @license^            Mozilla Public License 2.0
+// @license             BSD-3-Clause AND LicenseRef-MITNC-1.0
+// @license^            BSD 3-Clause License AND MIT + NO CLAUDE License (MITNC-1.0)
 // @grant               unsafeWindow
 // @charset		        UTF-8
 // @homepageURL         https://github.com/MehverSynRGB/AcFun-ScrollVolume
