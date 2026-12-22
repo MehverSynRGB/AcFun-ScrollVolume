@@ -2,7 +2,7 @@
 // @name                AcFun-ScrollVolume
 // @name:zh-CN          AcFun-滚轮调音量
 // @namespace           https://github.com/TitanRGB
-// @version             3.4
+// @version             3.5
 // @description         Change AcFun's volume by scroll, imitate Bilibili's style.
 // @description:zh-CN   滚动滚轮调节AcFun的音量，模仿B站样式。
 // @author              https://github.com/TitanRGB
